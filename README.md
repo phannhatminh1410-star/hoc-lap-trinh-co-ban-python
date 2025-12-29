@@ -1,1 +1,1 @@
-# hoc-lap-trinh-co-ban-python
+# hoc-lap-trinh-co-ban-c++
